@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"24 accepted, 0 rejected",records=24 accepted=24 rejected=0 findings=9,PASS,evidence/T01.log
+T02,Missing or empty input,Synthetic row with blank severity is rejected,records=25 accepted=24 rejected=1 findings=9 | REJECTED EVENT-9002: missing severity,PASS,evidence/T02.log
+T03,Constraint violation,Synthetic row with unsupported event_type is rejected,records=25 accepted=24 rejected=1 findings=9 | REJECTED EVENT-9003: invalid event_type malware,PASS,evidence/T03.log
